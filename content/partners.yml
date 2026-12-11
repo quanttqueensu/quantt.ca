@@ -11,6 +11,11 @@ current:
     logo: "/images/partners/nbc.jpg"
     description: "Canadian bank with global markets and quantitative research teams."
 
+  - name: "TD Securities"
+    logo: "/images/partners/td-securities.svg"
+    url: "https://www.tdsecurities.com"
+    description: "Investment banking and capital markets arm of TD Bank Group."
+
   - name: "Connor, Clark & Lunn"
     logo: "/images/partners/ccl.png"
     description: "Multi-boutique asset management firm specializing in quantitative investing."
