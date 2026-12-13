@@ -1,6 +1,6 @@
 ---
-title: "Natural Gas Storage Stress"
-slug: "natural-gas-storage-stress"
+title: "Systematic L/S Commodities"
+slug: "systematic-ls-commodities"
 manager: "Roan McReynolds"
 description: "A systematic commodities portfolio combining storage-stress research with a broader approach to futures trading."
 tech: ["Energy Markets", "Commodities", "Data Engineering", "Systematic Trading"]
