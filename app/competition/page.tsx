@@ -125,6 +125,7 @@ export default function CompetitionPage() {
                   ]
                 : []),
             ]}
+            links={[{ label: "QuantConnect", href: "https://www.quantconnect.com/research/" }]}
           />
         </Wrap>
       </div>

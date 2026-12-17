@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 
 interface ResearchTab {
@@ -10,8 +11,14 @@ interface ResearchTab {
   content: ReactNode;
 }
 
+/** A link styled as a tab that opens another site in a new browser tab. */
+interface LinkTab {
+  label: string;
+  href: string;
+}
+
 /** Research page tabs: one type of research at a time. A link to /competition#<id> opens that tab. */
-export default function ResearchTabs({ tabs }: { tabs: ResearchTab[] }) {
+export default function ResearchTabs({ tabs, links = [] }: { tabs: ResearchTab[]; links?: LinkTab[] }) {
   const [selected, setSelected] = useState(tabs[0]?.id);
   const refs = useRef<Record<string, HTMLButtonElement | null>>({});
 
@@ -27,7 +34,7 @@ export default function ResearchTabs({ tabs }: { tabs: ResearchTab[] }) {
     return () => window.removeEventListener("hashchange", open);
   }, [tabs]);
 
-  if (tabs.length <= 1) return <>{tabs[0]?.content ?? null}</>;
+  if (tabs.length <= 1 && links.length === 0) return <>{tabs[0]?.content ?? null}</>;
 
   const onKeyDown = (e: KeyboardEvent, i: number) => {
     let next: number | null = null;
@@ -76,6 +83,20 @@ export default function ResearchTabs({ tabs }: { tabs: ResearchTab[] }) {
             </button>
           );
         })}
+        {links.map((link) => (
+          <a
+            key={link.href}
+            href={link.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            role="presentation"
+            className="min-h-11 cs-tabs__link"
+          >
+            {link.label}
+            <ArrowUpRight aria-hidden="true" size={14} strokeWidth={2} />
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        ))}
       </div>
       {tabs.map((tab) => (
         <div key={tab.id} role="tabpanel" id={tab.id} aria-labelledby={`tab-${tab.id}`} hidden={selected !== tab.id}>
