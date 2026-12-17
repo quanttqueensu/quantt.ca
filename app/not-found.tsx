@@ -8,7 +8,7 @@ export default function NotFound() {
       cta={
         <div className="flex flex-wrap gap-x-4">
           <Button href="/">Go Home</Button>
-          <Button href="/competition">Explore Our Research</Button>
+          <Button href="/research">Explore Our Research</Button>
         </div>
       }
     />

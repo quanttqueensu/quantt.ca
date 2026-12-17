@@ -17,7 +17,7 @@ interface LinkTab {
   href: string;
 }
 
-/** Research page tabs: one type of research at a time. A link to /competition#<id> opens that tab. */
+/** Research page tabs: one type of research at a time. A link to /research#<id> opens that tab. */
 export default function ResearchTabs({ tabs, links = [] }: { tabs: ResearchTab[]; links?: LinkTab[] }) {
   const [selected, setSelected] = useState(tabs[0]?.id);
   const refs = useRef<Record<string, HTMLButtonElement | null>>({});

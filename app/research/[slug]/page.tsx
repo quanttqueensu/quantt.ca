@@ -50,7 +50,7 @@ export default async function ResearchArticlePage({ params }: { params: Promise<
     <article className="ra">
       <div className="cs-wrap ra-grid">
         <header className="ra-head">
-          <Link href="/competition#articles" className="ra-back">
+          <Link href="/research#articles" className="ra-back">
             Research
           </Link>
           <p className="ra-kicker">

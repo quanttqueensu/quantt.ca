@@ -45,7 +45,7 @@ export default function AchievementsPage() {
                   Coming Soon
                 </h2>
                 <p>
-                  See the <Link href="/competition">research papers</Link> from past project teams.
+                  See the <Link href="/research">research papers</Link> from past project teams.
                 </p>
               </div>
             </section>

@@ -93,7 +93,7 @@ function TieredView({ year }: { year: TeamYear }) {
       {(config.projectTeams ?? []).length > 0 && (
         <p className="cs-lede mt-2">
           Every project team published a paper.{" "}
-          <Link href="/competition" className="cs-link">
+          <Link href="/research" className="cs-link">
             Read the papers
           </Link>
         </p>

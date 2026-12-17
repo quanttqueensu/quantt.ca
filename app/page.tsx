@@ -70,7 +70,7 @@ export default function Home() {
                   {winner && ` The ${paperYear.config.year} competition winner was ${winner}.`}
                 </p>
               </div>
-              <Link href="/competition" className="cs-link whitespace-nowrap">
+              <Link href="/research" className="cs-link whitespace-nowrap">
                 Explore the Papers
               </Link>
             </div>

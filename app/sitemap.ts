@@ -11,7 +11,7 @@ const pages = [
   "/",
   "/portfolios",
   "/education",
-  "/competition",
+  "/research",
   "/team",
   "/achievements",
   "/gallery",
