@@ -614,7 +614,8 @@
     border-bottom: 1px solid var(--cs-line);
   }
   .cs-tabs + [role="tabpanel"] > .cs-row:first-child { border-top: 0; padding-top: 0; }
-  .cs-tabs button {
+  .cs-tabs button,
+  .cs-tabs a {
     font: 400 18px/26px var(--cs-font);
     color: var(--cs-navy);
     background: linear-gradient(var(--cs-blue-link), var(--cs-blue-link)) left bottom / 0 2px no-repeat;
@@ -622,7 +623,15 @@
     padding: 10px 0 12px;
     transition: color var(--cs-fast) ease-out, background-size 0.3s var(--cs-ease);
   }
+  .cs-tabs a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+  }
+  .cs-tabs a svg { opacity: 0.6; }
   .cs-tabs button:hover,
+  .cs-tabs a:hover,
   .cs-tabs button[aria-selected="true"] {
     color: var(--cs-blue);
     background-size: 100% 2px;
@@ -634,11 +643,14 @@
     scrollbar-width: none;
   }
   .cs-tabs--scroll::-webkit-scrollbar { display: none; }
-  .cs-tabs--scroll button { white-space: nowrap; flex-shrink: 0; }
+  .cs-tabs--scroll button,
+  .cs-tabs--scroll a { white-space: nowrap; flex-shrink: 0; }
   .cs-tabs__short { display: none; }
   @media (max-width: 640px) {
-    .cs-tabs--scroll { gap: 20px; }
-    .cs-tabs--scroll button { font-size: 16px; }
+    /* Wrap rather than hide a tab off-screen: the QuantConnect link drops to a second line on phones. */
+    .cs-tabs--scroll { flex-wrap: wrap; gap: 0 20px; overflow-x: visible; }
+    .cs-tabs--scroll button,
+    .cs-tabs--scroll a { font-size: 16px; }
     .cs-tabs__long { display: none; }
     .cs-tabs__short { display: inline; }
   }
