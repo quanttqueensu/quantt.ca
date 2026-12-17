@@ -40,7 +40,7 @@ export default function Hero() {
           options, and energy.
         </p>
         <div className="cs-hero__ctas">
-          <Button href="/competition" variant="accent">
+          <Button href="/research" variant="accent">
             Explore Our Research
           </Button>
           <Button href="/team" variant="ghost">

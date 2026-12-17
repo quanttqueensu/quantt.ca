@@ -49,7 +49,7 @@ export default function Footer() {
           <nav aria-label="Footer" className="cs-footer__col">
             <Link href="/portfolios">Portfolios</Link>
             <Link href="/education">Education</Link>
-            <Link href="/competition">Research</Link>
+            <Link href="/research">Research</Link>
             <Link href="/team">Team</Link>
           </nav>
           <div className="cs-footer__col">

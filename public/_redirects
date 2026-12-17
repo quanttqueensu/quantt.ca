@@ -9,3 +9,7 @@
 /blog /achievements 301
 /blog/ /achievements 301
 /blog/* /achievements 301
+
+# The Research page used to live at /competition (its name before the 2026-10-13 refresh).
+/competition /research 301
+/competition/ /research 301

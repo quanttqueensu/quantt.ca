@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 const navLinks = [
   { href: "/portfolios", label: "Portfolios" },
   { href: "/education", label: "Education" },
-  { href: "/competition", label: "Research" },
+  { href: "/research", label: "Research" },
   { href: "/team", label: "Team" },
   { href: "/partners", label: "Partners" },
   { href: "/achievements", label: "Achievements" },
@@ -18,9 +18,7 @@ const navLinks = [
 
 const isActive = (pathname: string, href: string) =>
   pathname === href ||
-  pathname.startsWith(`${href}/`) ||
-  // Research articles live under /research but belong to the Research tab.
-  (href === "/competition" && pathname.startsWith("/research/"));
+  pathname.startsWith(`${href}/`);
 
 export default function Navbar() {
   const pathname = usePathname();

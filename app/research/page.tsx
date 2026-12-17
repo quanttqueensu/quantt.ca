@@ -8,7 +8,7 @@ import type { TeamYear } from "@/lib/content";
 import { getCompetitionPapers, getTeamYears } from "@/lib/content";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/competition" },
+  alternates: { canonical: "/research" },
   title: "Research — QUANTT",
   description: "Research articles by QUANTT members, and papers from QUANTT's project teams and outside competitions.",
 };
