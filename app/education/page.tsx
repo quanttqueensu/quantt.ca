@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/education" },
   title: "Education — QUANTT",
   description:
-    "QUANTT's curriculum: markets and strategy types, coding and problem solving, strategy infrastructure from data to automation, and the math and probability underneath.",
+    "QUANTT's curriculum and the Systematic Trading Process lecture series: data, statistics, signals, factor models, portfolio construction, backtesting, trading costs, futures, rates and credit, options, risk and validation.",
 };
 
 function TopicList({ title, topics }: { title: string; topics: string[] }) {
@@ -58,7 +58,7 @@ export default function EducationPage() {
   const { media } = getSiteConfig();
 
   const items = chapters.map((ch) => ({
-    title: `Part ${ch.chapter}. ${ch.title}`,
+    title: `Lecture ${ch.chapter}. ${ch.title}`,
     content: (
       <div className="grid gap-8 md:grid-cols-2">
         {ch.body && <p className="max-w-[65ch] text-base text-body md:col-span-2">{ch.body}</p>}
@@ -100,10 +100,10 @@ export default function EducationPage() {
       <section id="modules" aria-labelledby="modules-title" className="cs-section scroll-mt-28">
         <Wrap>
           <h2 id="modules-title" className="cs-h2 cs-reveal mb-3">
-            Systematic Trading
+            Systematic Trading Process
           </h2>
           <p className="cs-lede cs-reveal mb-8 max-w-[65ch]">
-            A weekly lecture series that takes a strategy from first idea to a finished, tested product.
+            15 weekly 30-minute lectures, 26 November to 1 April.
           </p>
           {items.length > 0 ? (
             <Accordion items={items} />
