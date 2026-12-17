@@ -99,12 +99,9 @@ export default function EducationPage() {
 
       <section id="modules" aria-labelledby="modules-title" className="cs-section scroll-mt-28">
         <Wrap>
-          <h2 id="modules-title" className="cs-h2 cs-reveal mb-3">
+          <h2 id="modules-title" className="cs-h2 cs-reveal mb-8">
             Systematic Trading Process
           </h2>
-          <p className="cs-lede cs-reveal mb-8 max-w-[65ch]">
-            15 weekly 30-minute lectures, 26 November to 1 April.
-          </p>
           {items.length > 0 ? (
             <Accordion items={items} />
           ) : (
